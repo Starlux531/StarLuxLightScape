@@ -1,0 +1,5 @@
+# Preparation uses an explicit allowlist. This is not an upload authorization gate.
+*
+!.gitignore
+!README.md
+!RELEASE_POLICY.md
