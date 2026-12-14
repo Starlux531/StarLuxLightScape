@@ -3,3 +3,9 @@
 !.gitignore
 !README.md
 !RELEASE_POLICY.md
+!/README.en.md
+!/media/
+!/media/cover.webp
+!/media/gallery.webp
+!/media/demo-zh.webp
+!/media/demo-en.webp
