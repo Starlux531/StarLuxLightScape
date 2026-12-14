@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://hk.starluxsim.com/?lang=en"><img src="media/cover.webp" width="100%" alt="StarLuxLightScape for X-Plane 12 · Landing lights cutting through mist"></a>
+  <a href="https://hk.starluxsim.com/sls/?lang=en"><img src="media/cover.webp" width="100%" alt="StarLuxLightScape for X-Plane 12 · Landing lights cutting through mist"></a>
 </p>
 
 <p align="center">
-  <a href="https://hk.starluxsim.com/?lang=en"><strong>Website</strong></a> ·
-  <a href="https://hk.starluxsim.com/?lang=en#demo"><strong>Demo</strong></a> ·
-  <a href="https://hk.starluxsim.com/?lang=en#gallery">Gallery</a> ·
-  <a href="https://hk.starluxsim.com/?lang=en#support">FAQ</a> ·
+  <a href="https://hk.starluxsim.com/sls/?lang=en"><strong>Website</strong></a> ·
+  <a href="https://hk.starluxsim.com/sls/?lang=en#demo"><strong>Demo</strong></a> ·
+  <a href="https://hk.starluxsim.com/sls/?lang=en#gallery">Gallery</a> ·
+  <a href="https://hk.starluxsim.com/sls/?lang=en#support">FAQ</a> ·
   <a href="README.md">中文</a>
 </p>
 
@@ -14,15 +14,15 @@
 
 SLS uses night-light maps, terrain and visibility to reconstruct how city light scatters through the air. For pilots who care about the details of an approach, it also lets you set when airport lights come on and how far landing beams reach into fog.
 
-**The installer is not yet available.** [Try the panel in your browser](https://hk.starluxsim.com/?lang=en#demo) without installing the plugin.
+**The installer is not yet available.** [Try the panel in your browser](https://hk.starluxsim.com/sls/?lang=en#demo) without installing the plugin.
 
 ## Why fly with SLS?
 
 <p align="center"><em>Most promotional images are in-sim screenshots shared by members of our community.</em></p>
 
-[![X-Plane 12 by day and at dusk, with clear skies, a rainy apron, golden contrails, a gate at dusk, a cockpit sunset and a wing after rain](media/daylight.webp)](https://hk.starluxsim.com/?lang=en#gallery)
+[![X-Plane 12 by day and at dusk, with clear skies, a rainy apron, golden contrails, a gate at dusk, a cockpit sunset and a wing after rain](media/daylight.webp)](https://hk.starluxsim.com/sls/?lang=en#gallery)
 
-[![X-Plane 12 captures of city lights, a cockpit in cloud, illuminated cloud bases and a moonlit apron](media/gallery.webp)](https://hk.starluxsim.com/?lang=en#gallery)
+[![X-Plane 12 captures of city lights, a cockpit in cloud, illuminated cloud bases and a moonlit apron](media/gallery.webp)](https://hk.starluxsim.com/sls/?lang=en#gallery)
 
 **One plugin for the whole flight.** Adjust sky, clouds, ground lights, aircraft beams, color and exposure in one panel. You can tune them together without buying a separate plugin for each effect.
 
@@ -34,7 +34,7 @@ SLS uses night-light maps, terrain and visibility to reconstruct how city light 
 
 ## Try the color wheel
 
-[![Open the interactive SLS panel to explore lighting, RGB tint and A/B comparison](media/demo-en.webp)](https://hk.starluxsim.com/?lang=en#demo)
+[![Open the interactive SLS panel to explore lighting, RGB tint and A/B comparison](media/demo-en.webp)](https://hk.starluxsim.com/sls/?lang=en#demo)
 
 Open **Tone** and scroll to the **RGB palette**. Pick a warm tint on side A, then switch to B to compare the three gain values. Return to A and click **Undo** to reverse the whole drag.
 
@@ -87,6 +87,6 @@ Each activation code binds to one computer at a time. You can fly offline for up
 ---
 
 <p align="center">
-  <a href="https://hk.starluxsim.com/?lang=en#features">Explore features</a> ·
-  <a href="https://hk.starluxsim.com/?lang=en#demo">Open the demo</a>
+  <a href="https://hk.starluxsim.com/sls/?lang=en#features">Explore features</a> ·
+  <a href="https://hk.starluxsim.com/sls/?lang=en#demo">Open the demo</a>
 </p>

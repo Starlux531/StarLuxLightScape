@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://hk.starluxsim.com/"><img src="media/cover.webp" width="100%" alt="StarLuxLightScape · X-Plane 12 全天候视景增强插件，客机着陆灯穿透夜雾"></a>
+  <a href="https://hk.starluxsim.com/sls/"><img src="media/cover.webp" width="100%" alt="StarLuxLightScape · X-Plane 12 全天候视景增强插件，客机着陆灯穿透夜雾"></a>
 </p>
 
 <p align="center">
-  <a href="https://hk.starluxsim.com/"><strong>官网</strong></a> ·
-  <a href="https://hk.starluxsim.com/#demo"><strong>在线演示</strong></a> ·
-  <a href="https://hk.starluxsim.com/#gallery">图集</a> ·
-  <a href="https://hk.starluxsim.com/#support">帮助</a> ·
+  <a href="https://hk.starluxsim.com/sls/"><strong>官网</strong></a> ·
+  <a href="https://hk.starluxsim.com/sls/#demo"><strong>在线演示</strong></a> ·
+  <a href="https://hk.starluxsim.com/sls/#gallery">图集</a> ·
+  <a href="https://hk.starluxsim.com/sls/#support">帮助</a> ·
   <a href="README.en.md">English</a>
 </p>
 
@@ -14,15 +14,15 @@
 
 SLS 的光线重建技术结合城市夜光数据、地形与能见度，重现灯光在空气中散射的效果。我们既在意窗外的风景，也在意专业模拟飞行中的细节，比如低能见度进近时，机场灯光何时亮起、光束在雾中能照多远。
 
-**安装包暂未开放下载。** 现在可以直接在浏览器里[体验控制面板](https://hk.starluxsim.com/#demo)，无需安装插件。
+**安装包暂未开放下载。** 现在可以直接在浏览器里[体验控制面板](https://hk.starluxsim.com/sls/#demo)，无需安装插件。
 
 ## 为什么选择 SLS？
 
 <p align="center"><em>宣传图多数来自群友的实机截图</em></p>
 
-[![X-Plane 12 白天与黄昏实机画面，晴空俯瞰、雨中停机坪、云端金光、暮色登机口、座舱晚霞和雨后机翼](media/daylight.webp)](https://hk.starluxsim.com/#gallery)
+[![X-Plane 12 白天与黄昏实机画面，晴空俯瞰、雨中停机坪、云端金光、暮色登机口、座舱晚霞和雨后机翼](media/daylight.webp)](https://hk.starluxsim.com/sls/#gallery)
 
-[![X-Plane 12 实机画面，依次为舷窗城市夜景、驾驶舱穿云、城市灯光照亮低云、月夜停机坪](media/gallery.webp)](https://hk.starluxsim.com/#gallery)
+[![X-Plane 12 实机画面，依次为舷窗城市夜景、驾驶舱穿云、城市灯光照亮低云、月夜停机坪](media/gallery.webp)](https://hk.starluxsim.com/sls/#gallery)
 
 **从白天到夜晚，一款插件就够。** 天空与云层、地面与机载灯光、色调与曝光，都能在同一个面板里调节。想让几种效果彼此协调，不用再为每一项单独购买插件。
 
@@ -34,7 +34,7 @@ SLS 的光线重建技术结合城市夜光数据、地形与能见度，重现�
 
 ## 在浏览器里试一次调色
 
-[![打开 SLS 在线交互演示，体验灯光、RGB 调色板和 A/B 对比](media/demo-zh.webp)](https://hk.starluxsim.com/#demo)
+[![打开 SLS 在线交互演示，体验灯光、RGB 调色板和 A/B 对比](media/demo-zh.webp)](https://hk.starluxsim.com/sls/#demo)
 
 打开 **色调** 页，向下滚动到 **RGB 调色板**。在 A 侧选一个偏暖的颜色，切换到 B 侧对比三条增益滑轨的数值。切回 A 侧，点一次 **撤销** 就能还原刚才的拖动。
 
@@ -87,6 +87,6 @@ SLS 的光线重建技术结合城市夜光数据、地形与能见度，重现�
 ---
 
 <p align="center">
-  <a href="https://hk.starluxsim.com/#features">探索全部功能</a> ·
-  <a href="https://hk.starluxsim.com/#demo">打开在线演示</a>
+  <a href="https://hk.starluxsim.com/sls/#features">探索全部功能</a> ·
+  <a href="https://hk.starluxsim.com/sls/#demo">打开在线演示</a>
 </p>
