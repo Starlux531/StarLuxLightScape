@@ -10,19 +10,23 @@
   <a href="README.md">中文</a>
 </p>
 
-**StarLuxLightScape (SLS)** brings lighting, atmosphere and color controls into X-Plane 12. Tune the glow of a distant city, the reach of your landing lights and the haze under a low cloud base. Save the result with your preferred tint and exposure.
+**StarLuxLightScape (SLS) is an all-weather visual enhancement plugin for X-Plane 12.** Cruise in clear daylight. Descend through low cloud on a stormy night. Fly the same route and see it in a different light.
+
+SLS uses night-light maps, terrain and visibility to reconstruct how city light scatters through the air. For pilots who care about the details of an approach, it also lets you set when airport lights come on and how far landing beams reach into fog.
 
 **The installer is not yet available.** [Try the panel in your browser](https://hk.starluxsim.com/?lang=en#demo) without installing the plugin.
 
-## From cruise to touchdown
+## Why fly with SLS?
 
 [![X-Plane 12 captures of city lights, a cockpit in cloud, illuminated cloud bases and a moonlit apron](media/gallery.webp)](https://hk.starluxsim.com/?lang=en#gallery)
 
-**At cruise, bring the street grid into focus.** Adjust the size, falloff and bloom of distant lights. Use the day–night timeline to balance the lights at dusk and after dark.
+**One plugin for the whole flight.** Adjust sky, clouds, ground lights, aircraft beams, color and exposure in one panel. You can tune them together without buying a separate plugin for each effect.
 
-**On descent, follow the beams through cloud.** A night-light map places haze over illuminated areas. Let its strength and height respond to visibility. Tune the length, spread and warmth of individual aircraft beams, then set how dense and fast the mist looks from the cockpit.
+**Fine control or a shared preset.** With light groups and individual lamps, SLS offers hundreds of adjustments. Build your own look with the color wheel, lamp map and A/B comparison, or download a fellow pilot’s preset and apply the whole setup in one go.
 
-**On approach, let the weather trigger airport lights.** Set thresholds for visibility, rain or snow and adjust intensity separately. Choose how long to wait before returning control to X-Plane as conditions improve.
+**Built with frame rate in mind.** We optimized how X-Plane draws city haze. SLS processes nearby terrain first, then fills in the distance. It reuses terrain data as you adjust sensitivity to help keep frame rates steady.
+
+**Shaped by the StarLux community.** StarLux is a community of flight sim pilots. A preset you share might give another pilot just the night scene they wanted. A single missing-light report can help us improve an aircraft profile for everyone. We’ll keep listening and maintaining SLS as you fly.
 
 ## Try the color wheel
 
