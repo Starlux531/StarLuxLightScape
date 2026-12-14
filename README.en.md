@@ -18,6 +18,10 @@ SLS uses night-light maps, terrain and visibility to reconstruct how city light 
 
 ## Why fly with SLS?
 
+<p align="center"><em>Most promotional images are in-sim screenshots shared by members of our community.</em></p>
+
+[![X-Plane 12 by day and at dusk, with clear skies, a rainy apron, golden contrails, a gate at dusk, a cockpit sunset and a wing after rain](media/daylight.webp)](https://hk.starluxsim.com/?lang=en#gallery)
+
 [![X-Plane 12 captures of city lights, a cockpit in cloud, illuminated cloud bases and a moonlit apron](media/gallery.webp)](https://hk.starluxsim.com/?lang=en#gallery)
 
 **One plugin for the whole flight.** Adjust sky, clouds, ground lights, aircraft beams, color and exposure in one panel. You can tune them together without buying a separate plugin for each effect.

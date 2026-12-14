@@ -18,6 +18,10 @@ SLS 的光线重建技术结合城市夜光数据、地形与能见度，重现�
 
 ## 为什么选择 SLS？
 
+<p align="center"><em>宣传图多数来自群友的实机截图</em></p>
+
+[![X-Plane 12 白天与黄昏实机画面，晴空俯瞰、雨中停机坪、云端金光、暮色登机口、座舱晚霞和雨后机翼](media/daylight.webp)](https://hk.starluxsim.com/#gallery)
+
 [![X-Plane 12 实机画面，依次为舷窗城市夜景、驾驶舱穿云、城市灯光照亮低云、月夜停机坪](media/gallery.webp)](https://hk.starluxsim.com/#gallery)
 
 **从白天到夜晚，一款插件就够。** 天空与云层、地面与机载灯光、色调与曝光，都能在同一个面板里调节。想让几种效果彼此协调，不用再为每一项单独购买插件。
