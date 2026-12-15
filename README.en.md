@@ -14,7 +14,7 @@
 
 SLS uses night-light maps, terrain and visibility to reconstruct how city light scatters through the air. For pilots who care about the details of an approach, it also lets you set when airport lights come on and how far landing beams reach into fog.
 
-**The installer is not yet available.** [Try the panel in your browser](https://hk.starluxsim.com/sls/?lang=en#demo) without installing the plugin.
+**Version 1.1.3.6 is now available.** [Download SLS](https://hk.starluxsim.com/sls/?lang=en#download), [read the manual and quick reference in Chinese](https://hk.starluxsim.com/sls/?lang=en#guides), or [try the panel in your browser](https://hk.starluxsim.com/sls/?lang=en#demo).
 
 ## Why fly with SLS?
 
@@ -52,7 +52,7 @@ The demo uses sample data. The screenshots stay unchanged, and closing the panel
 | Atmospheric scattering, sky color and haze | — | ✓ |
 | City light on clouds and visibility-responsive urban haze | — | ✓ |
 
-**Each of the 20 preset slots holds an A and a B setup.** Start with XP yellow, warm white, diffuse white or metallic brown. Import a whole preset or just its tone or cloud settings.
+**Each of the 20 preset slots holds an A and a B setup.** On a fresh install, choose Warm White, Metallic Brown, High Brightness or Default Yellow. Import a whole preset or just its tone or cloud settings.
 
 ## Before you fly
 
@@ -78,9 +78,9 @@ Choose **Report missing lights** next to the aircraft on the volumetric lighting
 </details>
 
 <details>
-<summary><strong>Can I fly offline or move Premium to another computer?</strong></summary>
+<summary><strong>How do I activate Premium or switch computers?</strong></summary>
 
-Each activation code binds to one computer at a time. You can fly offline for up to seven days after a successful online check. Before changing computers or reinstalling Windows, save your code and unbind the old device in the **Activated** panel.
+Connect to the internet, select **Activate Premium** in the plugin and enter your code. Each code works on one computer at a time. Before switching computers or reinstalling Windows, save your code and unbind the current device in the **Activated** panel. Once confirmed, use the same code to activate Premium on your new setup.
 
 </details>
 
