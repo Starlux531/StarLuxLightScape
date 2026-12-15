@@ -80,7 +80,7 @@ Choose **Report missing lights** next to the aircraft on the volumetric lighting
 <details>
 <summary><strong>How do I activate Premium or switch computers?</strong></summary>
 
-Connect to the internet, select **Activate Premium** in the plugin and enter your code. Each code works on one computer at a time. Before switching computers or reinstalling Windows, save your code and unbind the current device in the **Activated** panel. Once confirmed, use the same code to activate Premium on your new setup.
+Connect to the internet, select **Activate** in the plugin and enter your code. Each code works on one computer at a time. Before switching computers or reinstalling Windows, save your code and select **Premium** → **Unbind this PC** on the original computer. Once confirmed, activate the new setup with the same code.
 
 </details>
 
