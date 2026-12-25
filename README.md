@@ -10,11 +10,14 @@
   <a href="README.en.md">English</a>
 </p>
 
+> [!WARNING]
+> **RTX 50 系列用户请跳过 1.1.4.0。** 使用 NVIDIA GeForce RTX 50 系列显卡时，1.1.4.0 可能导致大范围灯光丢失。**1.1.4.1 已修复此问题。** 建议所有用户[下载或升级至 1.1.4.1](https://hk.starluxsim.com/sls/#download)。
+
 **StarLuxLightScape（SLS）是一款为 X-Plane 12 打造的全天候视景增强插件。** 从晴空下的白昼巡航，到乌云密布的夜间进近，同一条航线，也有截然不同的风景。
 
 SLS 的光线重建技术结合城市夜光数据、地形与能见度，重现灯光在空气中散射的效果。我们既在意窗外的风景，也在意专业模拟飞行中的细节，比如低能见度进近时，机场灯光何时亮起、光束在雾中能照多远。
 
-**1.1.3.6 正式版已发布。** 前往官网[下载 SLS](https://hk.starluxsim.com/sls/#download) 或[查看使用手册与双面速查表](https://hk.starluxsim.com/sls/#guides)。也可以先在浏览器里[体验控制面板](https://hk.starluxsim.com/sls/#demo)。
+**1.1.4.1 正式版已发布。** 前往官网[下载 SLS](https://hk.starluxsim.com/sls/#download) 或[查看使用手册与双面速查表](https://hk.starluxsim.com/sls/#guides)。也可以先在浏览器里[体验控制面板](https://hk.starluxsim.com/sls/#demo)。
 
 ## 为什么选择 SLS？
 

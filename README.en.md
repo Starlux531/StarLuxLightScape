@@ -10,11 +10,14 @@
   <a href="README.md">中文</a>
 </p>
 
+> [!WARNING]
+> **Skip 1.1.4.0 on NVIDIA GeForce RTX 50 Series GPUs.** Version 1.1.4.0 can cause widespread loss of lighting on these GPUs. **Version 1.1.4.1 fixes this issue.** We recommend that all users [install or upgrade to 1.1.4.1](https://hk.starluxsim.com/sls/?lang=en#download).
+
 **StarLuxLightScape (SLS) is an all-weather visual enhancement plugin for X-Plane 12.** Cruise in clear daylight. Descend through low cloud on a stormy night. Fly the same route and see it in a different light.
 
 SLS uses night-light maps, terrain and visibility to reconstruct how city light scatters through the air. For pilots who care about the details of an approach, it also lets you set when airport lights come on and how far landing beams reach into fog.
 
-**Version 1.1.3.6 is now available.** [Download SLS](https://hk.starluxsim.com/sls/?lang=en#download), [read the manual and quick reference in Chinese](https://hk.starluxsim.com/sls/?lang=en#guides), or [try the panel in your browser](https://hk.starluxsim.com/sls/?lang=en#demo).
+**Version 1.1.4.1 is now available.** [Download SLS](https://hk.starluxsim.com/sls/?lang=en#download), [read the manual and quick reference in Chinese](https://hk.starluxsim.com/sls/?lang=en#guides), or [try the panel in your browser](https://hk.starluxsim.com/sls/?lang=en#demo).
 
 ## Why fly with SLS?
 
